@@ -3,7 +3,7 @@
   "source": "https://github.com/aglio-lab/rag-retrieval-tools",
   "license": "CC0-1.0",
   "last_verified": "2026-07-16",
-  "entry_count": 208,
+  "entry_count": 209,
   "category_count": 16,
   "categories": {
     "RAG Frameworks and Orchestration": 16,
@@ -12,7 +12,7 @@
     "Managed Retrieval APIs and Knowledge Bases": 15,
     "Embedding Models, APIs, and Libraries": 16,
     "Rerankers and Late-Interaction Retrieval": 12,
-    "Document Parsing, OCR, and Chunking": 15,
+    "Document Parsing, OCR, and Chunking": 16,
     "Web Crawling and Content Extraction": 10,
     "Ingestion, ETL, and Connectors": 8,
     "Graph RAG and Knowledge-Graph Retrieval": 13,
@@ -1089,6 +1089,17 @@
       "status": "active",
       "primary_url": "https://docs.cloud.llamaindex.ai/llamaparse",
       "description": "LlamaParse is LlamaIndex's managed document parser for PDFs and other files, producing structured text, Markdown, tables, images, layout metadata, and configurable parsing outputs.",
+      "secondary_links": []
+    },
+    {
+      "id": "document-parsing-ocr-and-chunking--evidentpage-pdf",
+      "name": "EvidentPage PDF",
+      "artifact_type": "tool",
+      "category": "Document Parsing, OCR, and Chunking",
+      "availability": "commercial",
+      "status": "active",
+      "primary_url": "https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=aglio_catalog&utm_medium=referral&utm_campaign=norte_nitido",
+      "description": "EvidentPage PDF converts public text-based PDF URLs into Markdown, JSON tables and RAG chunks with source page numbers, without OCR.",
       "secondary_links": []
     },
     {
