@@ -6,7 +6,7 @@
 
 **RAG and retrieval tools** are frameworks, databases, models, APIs, data pipelines, and evaluation systems used to find relevant evidence and supply it to an AI application. A typical retrieval-augmented generation (RAG) stack parses and chunks source data, represents it with lexical or vector indexes, retrieves and reranks candidates, generates a grounded answer, and evaluates the result. This directory covers each layer separately so that a RAG framework is not confused with a vector database, an embedding model with a reranker, or an evaluation toolkit with an observability platform.
 
-**Last reviewed:** 2026-07-16 · **16 categories** · **208 entries** · **Reviewed monthly** · Machine-readable index: [`data/tools.json`](data/tools.json) / [`data/tools.csv`](data/tools.csv)
+**Last reviewed:** 2026-07-16 · **16 categories** · **209 entries** · **Reviewed monthly** · Machine-readable index: [`data/tools.json`](data/tools.json) / [`data/tools.csv`](data/tools.csv)
 
 Every entry links to a primary source: the project's repository, official documentation or website, model card, dataset, or paper. Descriptions are factual summaries rather than endorsements. See [Methodology](#methodology) for scope, inclusion, ordering, verification, and counting rules.
 
@@ -344,6 +344,7 @@ Every entry links to a primary source: the project's repository, official docume
 | [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | 🟢 Open source | AutoRAG is an open-source optimization framework that evaluates combinations of parsing, chunking, retrieval, augmentation, reranking, and generation modules on a user's dataset. |
 | [Tonic Validate](https://github.com/TonicAI/tonic_validate) | 🟢 Open source | Tonic Validate is an open-source RAG evaluation library for answer similarity, retrieval precision and recall, answer consistency, augmentation accuracy, and benchmark reporting. |
 | [continuous-eval](https://github.com/relari-ai/continuous-eval) | 🟢 Open source | continuous-eval is an open-source framework for modular evaluation of retrieval, reranking, generation, classification, and agent pipelines with datasets and custom metrics. |
+| [Memora Checks](https://github.com/danielfullsite/memora-checks) | 🟢 Open source | Memora Checks is a local SDK and CLI that compares labeled retrieval results across versions and flags per-case regressions. |
 | [Giskard](https://github.com/Giskard-AI/giskard-oss) | 🔵 Open core | Giskard is an open-source testing library with a commercial platform for RAG evaluation, knowledge-base quality checks, hallucination testing, vulnerability scanning, and test generation. |
 | [Patronus AI](https://www.patronus.ai) | 🔒 Commercial | Patronus AI is a commercial evaluation and security platform with experiments, judge models, hallucination and RAG evaluators, red teaming, monitoring, and enterprise controls. |
 | [Galileo](https://galileo.ai) | 🔒 Commercial | Galileo is a commercial AI evaluation and observability platform with RAG quality metrics, retrieval and generation diagnostics, experiments, tracing, monitoring, and guardrails. |
